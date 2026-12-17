@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Lucy Njoki Njuki",
+    "section": "About me",
+    "text": "About me\nI’m a Research Assistant based in Manchester, UK, working in the THOR team at the University of Manchester. THOR (The Health and Occupation Research network) monitors the incidence of work-related ill-health across the UK. I work with large-scale clinical and electronic health record (EHR) data to support reproducible research and evidence generation in healthcare, and I have over seven years of experience working with complex health datasets, developing transparent analytical workflows, and producing statistical outputs for research and reporting.\nMy work focuses on building reproducible pipelines in R for data ingestion, cleaning, validation, and analysis. I am particularly interested in ensuring that analytical processes are well-documented, scalable, and interpretable. I have experience working with multi-table healthcare data structures and relational datasets, and I am comfortable translating these into structured workflows and database queries.\nAlongside my professional role, I am currently pursuing an MSc in Statistics and Data Science (Biostatistics). My academic and applied work increasingly intersects with artificial intelligence, including developing Shiny applications and experimenting with LLM-powered tools to enhance data interaction and usability.\nBeyond my technical work, I am an active contributor to the R community. I co-organise community initiatives and enjoy creating resources that make data science more accessible, including teaching materials, small R projects, and visual explanations of statistical concepts."
+  },
+  {
+    "objectID": "index.html#what-youll-find-on-this-site",
+    "href": "index.html#what-youll-find-on-this-site",
+    "title": "Lucy Njoki Njuki",
+    "section": "What you’ll find on this site",
+    "text": "What you’ll find on this site\nThis website brings together different aspects of my work:\n\nPublications: research outputs including journal articles and conference papers\nTalks: conference presentations, workshops, and community talks\nCourses: training and teaching materials in R and statistics\nFun R Things: small projects, experiments, and creative coding work\nStats Comics: visual explanations of statistical ideas\nTidyTuesday: charts I make each week to practise data visualisation\nMicroblogs: short posts with practical R tips and insights"
+  },
+  {
+    "objectID": "tidytuesday.html",
+    "href": "tidytuesday.html",
+    "title": "TidyTuesday",
+    "section": "",
+    "text": "TidyTuesday is a weekly data project from the R for Data Science community. A new dataset is shared every week, and anyone can make a chart with it and share their code.\nI use it to practise choosing the right chart for a question, sketching ideas by hand before I code them, and working out how much information a chart can hold before it becomes too much. Newest charts come first, so you can see how my plots have changed since my first contributions in 2020. Click a chart to see it full size. All my code is in my Tidy-Tuesday repository.\n\n\n2026\n\n\n\n\n\n8 women in 106 picks\nWeek 50 · Time Person of the Year\nHow often has Time named a woman Person of the Year, and for what? Each square is one year.\n\nR code\nData\n\n\n\n\n\n\nTexas has the biggest no-kill gap in the US\nWeek 49 · Shelter lifesaving by state\nHow many more dogs and cats each state's shelters would need to save to reach a 90% save rate.\n\nR code\nData\n\n\n\n\n\n\nFewer Marian apparitions get approved after 1950\nWeek 48 · Documented Catholic miracles\nClaims per decade for six kinds of miracle. 80% of Marian apparitions were approved before 1950, and none since.\n\nR code\nData\n\n\n\n\n\n\nDocumented miracles by country and century\nWeek 48 · Documented Catholic miracles\nItaly and France lead, and the 20th century has the most claims almost everywhere.\n\nR code\nData\n\n\n\n2025\n\n\n\n\n\nTop 100 ranked colours\nWeek 27 · xkcd colour survey\nThe 100 most-named colours from a survey of over 200,000 people, each shown with its hex code.\n\nR code\nData\n\n\n\n\n\n\nNSF grant terminations by directorate\nWeek 18 · National Science Foundation grant terminations\nWhere the terminated grants sat, by directorate and division.\n\nR code\nData\n\n\n\n\n\n\nFastest Pokémon ever\nWeek 13 · Pokémon\nThe ten fastest Pokémon by base speed, coloured by type.\n\nR code\nData\n\n\n\n2024\n\n\n\n\n\nDialogue density by episode and season\nWeek 47 · Bob's Burgers episodes\nHow dialogue-heavy each episode of Bob's Burgers is, season by season.\n\nR code\nData\n\n\n\n\n\n\nChess ratings for White and Black players\nWeek 40 · Chess games (Lichess)\nThe rating distributions of White and Black players, mirrored.\n\nR code\nData\n\n\n\n\n\n\nAttendance rate by university tier\nWeek 37 · Economic diversity and student outcomes\nHow attendance rates vary across US university tiers.\n\nR code\nData\n\n\n\n2021\n\n\nCode only\nThe Olympics\nWeek 31 · Olympics\nKenya's Olympians by sex.\n\nR code\nData\n\n\n\n2020\n\n\nCode only\nEuropean energy production\nWeek 32 · European energy\nEnergy production by type in each European country.\n\nR code\nData\n\n\n\nCode only\nAstronauts' time in space\nWeek 29 · Astronaut database\nTotal mission hours for astronauts, by nationality.\n\nR code\nData\n\n\n\nCode only\nBlack population in the US census\nWeek 25 · American slavery and Juneteenth\nFree and enslaved Black people in the US census, 1790 to 1870.\n\nR code\nData\n\n\n\nCode only\nAfrican American firsts\nWeek 24 · African American achievements\nAfrican American firsts by category and over time.\n\nR code\nData\n\n\n\nCode only\nAnimal Crossing villagers and reviews\nWeek 19 · Animal Crossing\nVillager personalities by gender, and how players graded the game.\n\nR code\nData\n\n\n\nCode only\nTour de France winners\nWeek 15 · Tour de France\nHow the winners' average speed has changed over time.\n\nR code\nData\n\n\n\nCode only\nThe Office ratings by season\nWeek 12 · The Office\nAverage IMDb rating for each season of The Office.\n\nR code\nData\n\n\n\nCode only\nFood and CO2 emissions\nWeek 8 · Food consumption and CO2 emissions\nCO2 emissions from different foods in Kenya and Uganda.\n\nR code\nData"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Validation of primary and secondary healthcare resource use and costs estimates in OMOP-mapped vs source CPRD-HES data in the UK\nFabiano G, Njuki L, Delmestri A, Pinedo Villanueva R\nConference Paper • ISPOR 2026, Philadelphia, USA • 2026\nView publication\n\n\n\nDouble burdened yet resilient: quality of life of caregivers of people with X-linked hypophosphatemia\nPinedo-Villanueva R, Njuki L, Sanchez-Santos MT, Javaid MK\nJournal Article • JBMR Plus • 2025\n\n\n\nDistinct clusters of carers with X-linked hypophosphataemia based on their quality of life\nNjuki L, Sanchez-Santos M, Javaid MK, Pinedo Villanueva R\nConference Paper • WCO-IOF-ESCEO 2025, Rome • 2025\n\n\n\nPrimary care resource utilisation and costs of fragility fractures in postmenopausal women in the UK using CPRD data mapped to OMOP common data model\nFabiano G, Chen X, Rathod-Mistry T, Delmestri A, Njuki LN\nConference Paper • ISPE 2024, Berlin • 2024\n\n\n\nFeasibility of a federated network analysis using real-world data mapped to OMOP common data model to estimate healthcare resource utilisation and costs of imminent subsequent fracture\nFabiano G, Chen X, Rathod-Mistry T, Delmestri A, Njuki LN\nConference Paper • ISPE 2024, Berlin • 2024\n\n\n\nThe epidemiology of psoriatic arthritis in the UK\nDruce, K. L., Yimer, B. B., Humphreys, J., Njuki, L. N., et al. \nJournal Article • Rheumatology • 2023\n\n\n\nStatistics with R - A Beginner’s Perspective\nOwango, J., & Njuki, N.\nBook / Guide • TCC Africa • 2021\nView publication"
+  },
+  {
+    "objectID": "microblogs.html",
+    "href": "microblogs.html",
+    "title": "Microblogs",
+    "section": "",
+    "text": "R can help choose dinner\n2023\nExample showing how to randomly select rows of a dataframe in R.\nRead more\n\n\n\nUser-defined ggplot2 function\n2023\nHow to wrap ggplot construction into a reusable function.\nRead more"
+  },
+  {
+    "objectID": "courses.html",
+    "href": "courses.html",
+    "title": "Courses & Training",
+    "section": "",
+    "text": "Data Manipulation with data.table in R\nInstructor • 2023\nHands-on workshop covering fast data manipulation with data.table.\nSLIDES | RECORDING |\nTags: data.table, workshop\n\n\n\nStatistics with R - A Beginner’s Perspective\nInstructor • 2022\nIntro to foundational statistics.\nSLIDES | RECORDING |\nTags: biostatistics, short-course"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "comics.html",
+    "href": "comics.html",
+    "title": "Stats Comics",
+    "section": "",
+    "text": "Stats Comic: Overfitting\n\n2024\nGeneralisation saves the day!\n\n\n\n\n\n\nStats Comic: P-value\n\n2024\nStatistics needs context."
+  },
+  {
+    "objectID": "fun-r.html",
+    "href": "fun-r.html",
+    "title": "Fun R Things",
+    "section": "",
+    "text": "Random Dinner picker (R demo)\n\n\nmini-demo\n\n\n\nSmall R snippet to randomly pick rows - for fun.\n\n\nPOST\n\n\n\n\n\nUser-defined ggplot2 function\n\n\ngist\n\n\n\nReusable function to make ggplot2 plots quickly.\n\n\nPOST"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of my data science, R projects, and creative work."
+  },
+  {
+    "objectID": "projects.html#fun-r-things",
+    "href": "projects.html#fun-r-things",
+    "title": "Projects",
+    "section": "Fun R Things",
+    "text": "Fun R Things\n\n\nRandom Dinner picker (R demo)\nSmall R snippet to randomly pick rows - for fun.\n\na\nhttps://github.com/LucyNjoki/randomly-selecting-rows-of-a-dataframe/\n_blank\npost\n\n\n\nUser-defined ggplot2 function\nReusable function to make ggplot2 plots quickly.\n\na\nhttps://lucynjuki.github.io/User-defined-Function-to-Create-a-ggplot2-plot/\n_blank\npost"
+  },
+  {
+    "objectID": "projects.html#stats-comics",
+    "href": "projects.html#stats-comics",
+    "title": "Projects",
+    "section": "Stats Comics",
+    "text": "Stats Comics\n\n\n\n\n\nStats Comic: Overfitting\n\nGeneralisation saves the day!\n\n\nStats Comic: P-value\n\nStatistics needs context."
+  },
+  {
+    "objectID": "projects.html#microblogs",
+    "href": "projects.html#microblogs",
+    "title": "Projects",
+    "section": "Microblogs",
+    "text": "Microblogs\n\n\n\n\n\nR can help choose dinner \nExample showing how to randomly select rows of a dataframe in R.\n\na\nhttps://lucynjoki.github.io/randomly-selecting-rows-of-a-dataframe/\n_blank\nRead more\n\n\n\nUser-defined ggplot2 function \nHow to wrap ggplot construction into a reusable function.\n\na\nhttps://lucynjoki.github.io/User-defined-Function-to-Create-a-ggplot2-plot/\n_blank\nRead more"
+  },
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks",
+    "section": "",
+    "text": "LGBTQ+ Movies Dataset & Analysis\nCollaboration Data Project • Online • 2026\nExploration of LGBTQ+ representation in movies using R.\nLinks: REPO · SLIDES\nTags: data, R, LGBTQ+\n\n\n\nR for Play – Manchester R User Group\nManchester R User Group • Manchester, UK • 2025\nInteractive session exploring playful and creative uses of R.\nLinks: REPO · SLIDES\nTags: R, community, fun\n\n\n\nPublication Ready Tables - User-defined functions\nR User Group University of Manchester • Manchester, UK • 2023\nHow to create publication-ready summary tables with reusable R functions.\nLinks: SLIDES · PAGE\nTags: R, tables, teaching\n\n\n\nMaking Project Management Seamless\nShinyConf 2023 • Online • 2023\nGantt chart + shiny app demo for lightweight project management.\nLinks: DEMO · REPO · RECORDING\nTags: Shiny, project-management"
+  }
+]
