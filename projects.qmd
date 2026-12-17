@@ -8,7 +8,7 @@ format:
 
 A selection of my data science, R projects, and creative work.
 
-## 💻 Fun R Things
+## Fun R Things
 
 ```{r}
 #| echo: false
@@ -51,7 +51,7 @@ tags$div(class = "card-grid", fun_cards)
 ```
 
 
-## 🎨 Stats Comics
+## Stats Comics
 
 <div class="card-grid">
 </div>
@@ -80,7 +80,7 @@ tags$div(class = "card-grid", comic_cards)
 ```
 
 
-## ✍🏽 Microblogs
+## Microblogs
 
 <div class="card-grid">
 </div>

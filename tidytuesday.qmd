@@ -1,0 +1,53 @@
+---
+title: "TidyTuesday"
+lightbox: true
+---
+
+[TidyTuesday](https://github.com/rfordatascience/tidytuesday){target="_blank"} is a weekly data project from the R for Data Science community. A new dataset is shared every week, and anyone can make a chart with it and share their code.
+
+I use it to practise choosing the right chart for a question, sketching ideas by hand before I code them, and working out how much information a chart can hold before it becomes too much. Newest charts come first, so you can see how my plots have changed since my first contributions in 2020. Click a chart to see it full size. All my code is in my [Tidy-Tuesday repository](https://github.com/LucyNjoki/Tidy-Tuesday){target="_blank"}.
+
+```{r}
+#| label: render-tidytuesday
+#| echo: false
+#| message: false
+#| warning: false
+
+library(yaml)
+library(htmltools)
+
+tt <- yaml::read_yaml("data/tidytuesday.yml")
+
+card <- function(p) {
+  tags$div(
+    class = "card tt-card",
+    if (!is.null(p$image)) {
+      tags$a(
+        href = p$image, class = "lightbox", `data-gallery` = "tidytuesday",
+        `data-description` = p$caption,
+        tags$img(src = p$thumb, class = "tt-thumb", alt = p$alt, loading = "lazy")
+      )
+    } else {
+      tags$div(class = "tt-noimg", "Code only")
+    },
+    tags$h3(p$title),
+    tags$div(class = "meta", paste0("Week ", p$week, " \u00b7 ", p$dataset)),
+    if (!is.null(p$caption)) tags$p(p$caption),
+    tags$div(
+      class = "links",
+      if (!is.null(p$script)) tags$a(href = p$script, target = "_blank", "R code"),
+      if (!is.null(p$data))   tags$a(href = p$data,   target = "_blank", "Data")
+    )
+  )
+}
+
+years <- sort(unique(vapply(tt, function(p) as.integer(p$year), 1L)), decreasing = TRUE)
+
+tagList(lapply(years, function(y) {
+  these <- Filter(function(p) as.integer(p$year) == y, tt)
+  tagList(
+    tags$h2(class = "tt-year", y),
+    tags$div(class = "card-grid", lapply(these, card))
+  )
+}))
+```

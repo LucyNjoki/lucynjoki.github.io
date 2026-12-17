@@ -50,18 +50,8 @@ for (talk in talks) {
       nm <- link_names[i]
       url <- talk$links[[nm]]
 
-      # Icon mapping
-      icon <- switch(tolower(nm),
-        "repo" = "💻",
-        "slides" = "📑",
-        "demo" = "🚀",
-        "recording" = "🎥",
-        "page" = "🌐",
-        "🔗"
-      )
-
       if (!is.null(url) && nzchar(url)) {
-        cat(icon, " [", toupper(nm), "](", url, ")", sep="")
+        cat("[", toupper(nm), "](", url, ")", sep="")
 
         # Add separator only if not last
         if (i < length(link_names)) {

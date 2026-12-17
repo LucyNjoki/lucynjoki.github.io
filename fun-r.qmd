@@ -24,19 +24,10 @@ for (row in items) {
     for (nm in names(row$links)) {
       url <- row$links[[nm]]
 
-      icon <- switch(tolower(nm),
-        "post" = "📝",
-        "repo" = "💻",
-        "demo" = "🚀",
-        "slides" = "📑",
-        "recording" = "🎥",
-        "🔗"
-      )
-
       link_html <- paste0(
         link_html,
         "<a class='link-btn' href='", url, "' target='_blank'>",
-        icon, " ", toupper(nm),
+        toupper(nm),
         "</a> "
       )
     }

@@ -16,14 +16,14 @@ pubs <- pubs[order(sapply(pubs, function(x) -as.numeric(x$year)))]
 
 for (p in pubs) {
 
-  cat("### 📄 ", p$title, "\n\n")
+  cat("### ", p$title, "\n\n")
 
   cat(p$authors, "\n\n")
 
   cat("*", p$type, " • ", p$venue, " • ", p$year, "*\n\n", sep="")
 
   if (!is.null(p$link)) {
-    cat("🔗 [View publication](", p$link, ")\n\n")
+    cat("[View publication](", p$link, ")\n\n")
   }
 
   cat("---\n\n")

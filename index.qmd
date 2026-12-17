@@ -3,13 +3,13 @@ title: ""
 format: html
 ---
 
-<div class="hero">
-  <img src="_resources/LNN_Logo.png" class="logo-hex" width="160">
-</div>
+::: hero
+<img src="_resources/LNN_hex_logo.png" alt="Lucy Njoki Njuki hex logo" class="logo-hex"/>
+:::
 
-## 👋🏿 About me
+## About me
 
-I am a Data Analyst at the University of Oxford, working with large-scale clinical and electronic health record (EHR) data to support reproducible research and evidence generation in healthcare. I have over seven years of experience working with complex health datasets, developing transparent analytical workflows, and producing statistical outputs for research and reporting.
+I'm a Research Assistant based in Manchester, UK, working in the [THOR team](https://sites.manchester.ac.uk/thor/){target="_blank"} at the University of Manchester. THOR (The Health and Occupation Research network) monitors the incidence of work-related ill-health across the UK. I work with large-scale clinical and electronic health record (EHR) data to support reproducible research and evidence generation in healthcare, and I have over seven years of experience working with complex health datasets, developing transparent analytical workflows, and producing statistical outputs for research and reporting.
 
 My work focuses on building reproducible pipelines in R for data ingestion, cleaning, validation, and analysis. I am particularly interested in ensuring that analytical processes are well-documented, scalable, and interpretable. I have experience working with multi-table healthcare data structures and relational datasets, and I am comfortable translating these into structured workflows and database queries.
 
@@ -17,15 +17,16 @@ Alongside my professional role, I am currently pursuing an MSc in Statistics and
 
 Beyond my technical work, I am an active contributor to the R community. I co-organise community initiatives and enjoy creating resources that make data science more accessible, including teaching materials, small R projects, and visual explanations of statistical concepts.
 
----
+------------------------------------------------------------------------
 
-## 🔍 What you’ll find on this site
+## What you’ll find on this site
 
 This website brings together different aspects of my work:
 
-- 📄 **Publications**: research outputs including journal articles and conference papers  
-- 🎤 **Talks**: conference presentations, workshops, and community talks  
-- 📚 **Courses**: training and teaching materials in R and statistics  
-- 💻 **Fun R Things**: small projects, experiments, and creative coding work  
-- 🎨 **Stats Comics**: visual explanations of statistical ideas  
-- ✍🏿 **Microblogs**: short posts with practical R tips and insights  
+- **Publications**: research outputs including journal articles and conference papers
+- **Talks**: conference presentations, workshops, and community talks
+- **Courses**: training and teaching materials in R and statistics
+- **Fun R Things**: small projects, experiments, and creative coding work
+- **Stats Comics**: visual explanations of statistical ideas
+- **TidyTuesday**: charts I make each week to practise data visualisation
+- **Microblogs**: short posts with practical R tips and insights

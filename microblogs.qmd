@@ -8,7 +8,7 @@ format: html
 #| echo: false
 #| message: false
 #| warning: false
-#| results: asis   # 👈 ensures markdown is rendered correctly
+#| results: asis   # ensures markdown is rendered correctly
 
 library(yaml)
 library(dplyr)
@@ -49,15 +49,14 @@ for (i in seq_len(nrow(posts))) {
 
   url_i <- get_url(posts$link[i])
 
-  # ✨ emoji added here
-  cat("### ✨ ", title_i, "\n\n")
+  cat("### ", title_i, "\n\n")
 
-  cat("📅 ", year_i, "*\n\n")
+  cat("*", year_i, "*\n\n", sep = "")
 
   cat(desc_i, "\n\n")
 
   if (!is.null(url_i)) {
-    cat("🔗 [Read more](", url_i, "){target=\"_blank\"}\n\n")
+    cat("[Read more](", url_i, "){target=\"_blank\"}\n\n")
   }
 
   cat("---\n\n")

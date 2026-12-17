@@ -1,213 +1,308 @@
-/* =========================
-   🌸 PALETTE (YOUR COLORS)
-========================= */
-:root {
-  --deep: #590d22;
-  --dark: #800f2f;
-  --mid: #c9184a;
-  --accent: #ff4d6d;
-  --light: #ffccd5;
-  --bg: #fff0f3;
+/* =========================================================
+   Lucy Njoki Njuki: hot pink + burgundy + black theme
+   Professional base, cute details (hearts, soft corners), Georgia throughout
+========================================================= */
 
-  --gradient-main: linear-gradient(90deg, #800f2f, #c9184a, #ff4d6d);
+:root {
+  /* Burgundy */
+  --burg-deep: #4A0A1F;
+  --burg:      #7A1233;
+
+  /* Hot pink */
+  --hot:       #FF2E93;   /* accents, hearts, active states */
+  --pink:      #D6106E;   /* deeper pink for readable link text */
+  --pink-soft: #FFC2DD;
+  --blush:     #FFF0F6;
+
+  /* Black */
+  --black:     #141114;
+
+  /* Neutrals */
+  --bg:        #FFFBFD;
+  --text:      #1F1A1E;
+  --muted:     #5E5560;
+
+  --gradient-main: linear-gradient(90deg, var(--burg), var(--hot));
+  --radius: 16px;
 }
 
 /* =========================
-   🧠 TYPOGRAPHY (Georgia)
+   TYPOGRAPHY
 ========================= */
 body {
   font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.6;
-  background: #fff0f3;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
 }
 
-/* Headings */
-h1, h2, h3 {
+h1, h2, h3, h4,
+.title, .navbar-title {
   font-family: Georgia, "Times New Roman", serif;
-  color: var(--dark);
-  font-weight: 600;
+  color: var(--burg-deep);
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
-/* Paragraph text */
-p {
-  font-size: 1.05rem;
+p, li { font-size: 1.04rem; }
+
+/* Justified body text (hyphenation keeps the spacing even) */
+main p,
+main li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
 }
+/* ...but keep short card text left-aligned so it doesn't stretch */
+.card p, .card li, .card .meta { text-align: left; hyphens: manual; }
+
+/* Section headers: burgundy-to-hot-pink gradient text, plus a small heart underline */
+h2 {
+  background: var(--gradient-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border-bottom: none;
+  padding-bottom: 0.4rem;
+  position: relative;
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 3px;
+  margin-top: 0.45rem;
+  border-radius: 3px;
+  background: var(--gradient-main);
+}
+
+h3 { margin-top: 1.5rem; color: var(--burg); font-size: 1.3rem; line-height: 1.35; }
+
+#TOC, nav[role="doc-toc"] { font-size: 0.85rem; }
 
 /* =========================
-   🌈 ANIMATED NAVBAR
+   NAVBAR
 ========================= */
 .navbar {
-  background: linear-gradient(270deg, #800f2f, #c9184a, #ff4d6d);
-  background-size: 400% 400%;
-  animation: gradientShift 16s ease infinite;
-}
-
-@keyframes gradientShift {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+  background: var(--black) !important;
+  border-bottom: 4px solid transparent;
+  border-image: var(--gradient-main) 1;
+  box-shadow: 0 2px 14px rgba(20, 17, 20, 0.25);
 }
 
 .navbar .nav-link,
-.navbar .navbar-brand {
-  color: white !important;
+.navbar .navbar-brand,
+.navbar .navbar-title {
+  color: #fff !important;
 }
 
-.navbar .nav-link.active {
-  font-weight: 600;
-  border-bottom: 2px solid white;
+/* keep the name readable on smaller laptop screens */
+.navbar .navbar-title { white-space: nowrap; }
+
+.navbar .navbar-title {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 0.3rem 0.65rem !important;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  transition: background 0.2s ease;
 }
 
 .navbar .nav-link:hover {
-  opacity: 0.85;
+  background: rgba(255, 46, 147, 0.18);
+}
+
+.navbar .nav-link.active {
+  background: var(--hot);
+  font-weight: 600;
+}
+
+/* small hex logo in the navbar */
+.navbar-brand-logo img,
+.navbar-logo {
+  max-height: 38px;
+  border-radius: 0 !important;
+}
+
+/* custom image icons (ResearchGate, Scholar) */
+.navbar .nav-link img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  border-radius: 4px;
+  background: #fff;
+  padding: 1px;
 }
 
 /* =========================
-   🔗 LINKS
+   LINKS
 ========================= */
 a {
-  color: var(--mid);
+  color: var(--pink);
   font-weight: 500;
   text-decoration: none;
+  transition: color 0.15s ease;
 }
-
-a:hover {
-  color: var(--dark);
-}
+a:hover { color: var(--burg); }
 
 /* =========================
-   🧊 GLASS CARDS
+   HERO / LOGO
 ========================= */
+.hero {
+  display: flex;
+  justify-content: center;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.logo-hex {
+  width: 260px;
+  max-width: 70vw;
+  height: auto;
+  border-radius: 0 !important;
+  filter: drop-shadow(0 8px 18px rgba(122, 18, 51, 0.25));
+  transition: transform 0.3s ease;
+}
+.logo-hex:hover { transform: rotate(-4deg) scale(1.04); }
+
+/* =========================
+   CARDS
+========================= */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  margin: 8px 0 28px;
+}
+
 .card {
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-
-  background: rgba(255, 240, 243, 0.7);
-  border: 1px solid var(--light);
-
-  padding: 16px;
-  border-radius: 14px;
-
-  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
-
+  background: #fff;
+  border: 1px solid #EFE3E7;
+  border-top: 4px solid var(--burg);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(20, 17, 20, 0.06);
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
+.card-grid .card:nth-child(even) { border-top-color: var(--pink); }
 
 .card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 28px rgba(201, 24, 74, 0.25);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(255, 46, 147, 0.18);
 }
 
-/* GRID */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
-  gap: 18px;
-  margin: 8px 0 24px 0;
-}
+.card h3 { margin: 0 0 8px; font-size: 1.1rem; }
+.card p { color: var(--muted); }
+.card .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 10px; }
 
-/* TEXT */
-.card h3 {
-  margin: 0 0 8px 0;
-  font-size: 1.1rem;
-}
-
-.card p {
-  color: #555;
-}
-
-.card .meta {
-  color: #666;
-  font-size: 0.9rem;
-  margin-bottom: 10px;
-}
-
-/* =========================
-   🔘 BUTTON LINKS
-========================= */
+/* Buttons inside cards */
 .card .links {
   margin-top: 12px;
   display: flex;
   gap: 8px;
   flex-wrap: wrap;
 }
-
 .card .links a {
-  padding: 6px 10px;
-  border-radius: 6px;
-  font-size: 0.9rem;
-
-  background: var(--light);
-  color: var(--dark);
-  border: 1px solid var(--mid);
-
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  background: var(--blush);
+  color: var(--burg);
+  border: 1px solid #F1D3DB;
   transition: all 0.2s ease;
 }
-
 .card .links a:hover {
-  background: var(--gradient-main);
-  color: white;
+  background: var(--burg);
+  border-color: var(--burg);
+  color: #fff;
 }
 
 /* =========================
-   🧱 GENERAL LAYOUT
+   GENERAL
 ========================= */
-
-/* Gradient section headers */
-h2 {
-  background: var(--gradient-main);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-}
-
-/* spacing */
-h3 {
-  margin-top: 1.5rem;
-}
+img { border-radius: 12px; }
 
 hr {
-  margin: 2rem 0;
+  margin: 2.2rem auto;
+  border: 0;
+  height: 2px;
+  width: 120px;
+  opacity: 1;
+  background: var(--gradient-main);
+  border-radius: 2px;
 }
 
-/* images */
-img {
-  border-radius: 12px;
+blockquote {
+  border-left: 4px solid var(--hot);
+  background: var(--blush);
+  padding: 0.8rem 1rem;
+  border-radius: 0 12px 12px 0;
 }
 
-/* navbar icons alignment */
-.navbar .nav-link {
-  display: flex;
-  align-items: center;
-  gap: 6px;
+code:not(pre code) {
+  background: var(--blush);
+  color: var(--black);
+  border-radius: 6px;
+  padding: 0.1em 0.35em;
 }
 
-/* fix custom icons */
-.navbar .nav-link img {
-  width: 20px;
-  height: 20px;
-  object-fit: contain;
+/* Table of contents */
+#TOC .nav-link.active,
+.sidebar nav[role="doc-toc"] ul > li > a.active {
+  color: var(--burg) !important;
+  border-left-color: var(--burg) !important;
 }
 
-/* =========================
-   🔷 LOGO (HEXAGON)
-========================= */
-.logo-hex {
-  width: 180px;
-  clip-path: polygon(
-    25% 5%, 75% 5%,
-    100% 50%,
-    75% 95%, 25% 95%,
-    0% 50%
-  );
+/* Footer */
+.nav-footer { color: var(--muted); }
+
+::selection { background: var(--pink-soft); color: var(--black); }
+
+/* Images inside cards (e.g. comic thumbnails) stay inside the card */
+.card img,
+.comic-thumb {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 12px;
 }
 
-/* Center the hero section */
-.hero {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
+/* ---------- TidyTuesday ---------- */
+.tt-year {
+  margin-top: 2.2rem;
+}
+.tt-card .tt-thumb {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: top left;   /* shows each chart's title */
+  border-radius: 10px;
+  border: 1px solid #EFE3E7;
+  margin-bottom: 12px;
+  transition: transform 0.2s ease;
+}
+.tt-card a.lightbox:hover .tt-thumb { transform: scale(1.02); }
+.tt-card h3 { font-size: 1.1rem; }
+.tt-noimg {
+  display: inline-block;
+  align-self: flex-start;
+  margin-bottom: 10px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px dashed #E3C9D1;
+  background: var(--blush);
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-style: italic;
 }

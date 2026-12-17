@@ -1,0 +1,205 @@
+# TidyTuesday charts, newest first.
+# To add one: put the image in _resources/tidytuesday/ (a full-size .jpg and a -thumb.jpg),
+# then copy an entry below and change it.
+
+- title: "8 women in 106 picks"
+  year: 2026
+  week: 50
+  date: 2026-12-15
+  dataset: "Time Person of the Year"
+  image: _resources/tidytuesday/2026-wk50-poty-women.jpg
+  thumb: _resources/tidytuesday/2026-wk50-poty-women-thumb.jpg
+  caption: "How often has Time named a woman Person of the Year, and for what? Each square is one year."
+  alt: "A strip of 100 squares, one per year from 1927 to 2026. Men are grey, groups or ideas are outlines and the 8 women are pink: Wallis Simpson, Soong Mei-ling, Elizabeth II, Corazon Aquino, Angela Merkel, Greta Thunberg, Kamala Harris and Taylor Swift. A label marks 33 years without a woman between 1952 and 1986."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2026/wk50_poty_women.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-15
+
+- title: "Texas has the biggest no-kill gap in the US"
+  year: 2026
+  week: 49
+  date: 2026-12-08
+  dataset: "Shelter lifesaving by state"
+  image: _resources/tidytuesday/2026-wk49-shelter-gap.jpg
+  thumb: _resources/tidytuesday/2026-wk49-shelter-gap-thumb.jpg
+  caption: "How many more dogs and cats each state's shelters would need to save to reach a 90% save rate."
+  alt: "A tile-grid map of US states, each square sized by its no-kill gap in 2025. Texas (78,800), California (54,400) and North Carolina (36,900) have the largest squares. Four states are marked no-kill. A paw pictogram compares Texas with the 35 states plus D.C. with the smallest gaps (70,500 combined)."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2026/wk49_shelter_lifesaving.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-08
+
+- title: "Fewer Marian apparitions get approved after 1950"
+  year: 2026
+  week: 48
+  date: 2026-12-01
+  dataset: "Documented Catholic miracles"
+  image: _resources/tidytuesday/2026-wk48-miracles.jpg
+  thumb: _resources/tidytuesday/2026-wk48-miracles-thumb.jpg
+  caption: "Claims per decade for six kinds of miracle. 80% of Marian apparitions were approved before 1950, and none since."
+  alt: "Bar charts of claimed miracles per decade from the 1000s to the 2000s. The main panel, Marian apparitions, is coloured by the Church's ruling: mostly approved before 1950, and only rejected or undecided after it, while claims peak in the 1990s. Five smaller lanes show the timing of other miracle types."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2026/wk48_miracles.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-01
+
+- title: "Documented miracles by country and century"
+  year: 2026
+  week: 48
+  date: 2026-12-01
+  dataset: "Documented Catholic miracles"
+  image: _resources/tidytuesday/2026-wk48-miracles-country.jpg
+  thumb: _resources/tidytuesday/2026-wk48-miracles-country-thumb.jpg
+  caption: "Italy and France lead, and the 20th century has the most claims almost everywhere."
+  alt: "A heatmap of the 15 countries with the most dated miracle claims, by century. Brighter cells mean more claims. Italy (303) and France (218) lead, and the 20th-century column is brightest for most countries."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2026/wk48_miracles_country_century.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2026/2026-12-01
+
+- title: "Top 100 ranked colours"
+  year: 2025
+  week: 27
+  date: 2025-07-08
+  dataset: "xkcd colour survey"
+  image: _resources/tidytuesday/2025-wk27-xkcd-colours.jpg
+  thumb: _resources/tidytuesday/2025-wk27-xkcd-colours-thumb.jpg
+  caption: "The 100 most-named colours from a survey of over 200,000 people, each shown with its hex code."
+  alt: "A grid of 100 colour swatches in five columns, each labelled with its name and hex code, from purple, green and blue at the top of the ranking down to less common names."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2025/SRC/wk_27_xkcd_survey.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-07-08
+
+- title: "NSF grant terminations by directorate"
+  year: 2025
+  week: 18
+  date: 2025-05-06
+  dataset: "National Science Foundation grant terminations"
+  image: _resources/tidytuesday/2025-wk18-nsf-terminations.jpg
+  thumb: _resources/tidytuesday/2025-wk18-nsf-terminations-thumb.jpg
+  caption: "Where the terminated grants sat, by directorate and division."
+  alt: "A treemap of terminated NSF grants. STEM Education is the largest block, followed by Social, Behavioral and Economic Sciences, with smaller blocks for other directorates."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2025/SRC/wk_18_Science_Foundation_Grant.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-05-06
+
+- title: "Fastest Pokémon ever"
+  year: 2025
+  week: 13
+  date: 2025-04-01
+  dataset: "Pokémon"
+  image: _resources/tidytuesday/2025-wk13-pokemon.jpg
+  thumb: _resources/tidytuesday/2025-wk13-pokemon-thumb.jpg
+  caption: "The ten fastest Pokémon by base speed, coloured by type."
+  alt: "A horizontal bar chart of the ten fastest Pokémon on a dark background. Ninjask is fastest at 160, followed by Electrode and Deoxys at 150."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2025/SRC/wk_13_pokemon.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2025/2025-04-01
+
+- title: "Dialogue density by episode and season"
+  year: 2024
+  week: 47
+  date: 2024-11-19
+  dataset: "Bob's Burgers episodes"
+  image: _resources/tidytuesday/2024-wk47-bobs-burgers.jpg
+  thumb: _resources/tidytuesday/2024-wk47-bobs-burgers-thumb.jpg
+  caption: "How dialogue-heavy each episode of Bob's Burgers is, season by season."
+  alt: "A heatmap of Bob's Burgers episodes by season, coloured by dialogue density from yellow (lower) to purple (higher). Grey cells mark missing episodes."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2024/wk_47-2024.Rmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-11-19
+
+- title: "Chess ratings for White and Black players"
+  year: 2024
+  week: 40
+  date: 2024-10-01
+  dataset: "Chess games (Lichess)"
+  image: _resources/tidytuesday/2024-wk40-chess.jpg
+  thumb: _resources/tidytuesday/2024-wk40-chess-thumb.jpg
+  caption: "The rating distributions of White and Black players, mirrored."
+  alt: "A mirrored density plot of player ratings, White above in orange and Black below in purple. Both peak at around 1,500."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2024/September/wk40-25_9_2024.qmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-10-01
+
+- title: "Attendance rate by university tier"
+  year: 2024
+  week: 37
+  date: 2024-09-10
+  dataset: "Economic diversity and student outcomes"
+  image: _resources/tidytuesday/2024-wk37-economic-diversity.jpg
+  thumb: _resources/tidytuesday/2024-wk37-economic-diversity-thumb.jpg
+  caption: "How attendance rates vary across US university tiers."
+  alt: "Box plots of attendance rates for six university tiers. Ivy Plus universities have the highest and most spread-out rates, while the other tiers sit close to zero."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2024/September/wk37-11_9_2024.qmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-10
+# 2020-2021: my first contributions. The plots were not saved, so these link to the code only.
+
+- title: "The Olympics"
+  year: 2021
+  week: 31
+  date: 2021-07-27
+  dataset: "Olympics"
+  caption: "Kenya's Olympians by sex."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/The%20Olympics/Olympics.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-07-27
+
+- title: "European energy production"
+  year: 2020
+  week: 32
+  date: 2020-08-04
+  dataset: "European energy"
+  caption: "Energy production by type in each European country."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/European-Energy/europenergyprod.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-04
+
+- title: "Astronauts' time in space"
+  year: 2020
+  week: 29
+  date: 2020-07-14
+  dataset: "Astronaut database"
+  caption: "Total mission hours for astronauts, by nationality."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Astronauts/Astronauts.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-07-14
+
+- title: "Black population in the US census"
+  year: 2020
+  week: 25
+  date: 2020-06-16
+  dataset: "American slavery and Juneteenth"
+  caption: "Free and enslaved Black people in the US census, 1790 to 1870."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/BlackSlaveryEra-Census%20-16-06-2020/BlackSlavery-Census-16-06-2020.rmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-16
+
+- title: "African American firsts"
+  year: 2020
+  week: 24
+  date: 2020-06-09
+  dataset: "African American achievements"
+  caption: "African American firsts by category and over time."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/African-American-Achievement/AfricanAmerican-09-06-2020.rmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-09
+
+- title: "Animal Crossing villagers and reviews"
+  year: 2020
+  week: 19
+  date: 2020-05-05
+  dataset: "Animal Crossing"
+  caption: "Villager personalities by gender, and how players graded the game."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Animals.Rmd
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-05-05
+
+- title: "Tour de France winners"
+  year: 2020
+  week: 15
+  date: 2020-04-07
+  dataset: "Tour de France"
+  caption: "How the winners' average speed has changed over time."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Tours_de_France.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07
+
+- title: "The Office ratings by season"
+  year: 2020
+  week: 12
+  date: 2020-03-17
+  dataset: "The Office"
+  caption: "Average IMDb rating for each season of The Office."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/office_ratings_imdb.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-03-17
+
+- title: "Food and CO2 emissions"
+  year: 2020
+  week: 8
+  date: 2020-02-18
+  dataset: "Food consumption and CO2 emissions"
+  caption: "CO2 emissions from different foods in Kenya and Uganda."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/food_consumption.R
+  data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-02-18
