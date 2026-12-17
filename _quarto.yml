@@ -3,11 +3,13 @@ project:
 
 website:
   title: "Lucy Njoki Njuki"
-  favicon: _resources/LNN_Logo.png
-  image: _resources/LNN_Logo.png
-  site-url: https://lucynjokinjuki.github.io
+  favicon: _resources/LNN_hex_logo.png
+  image: _resources/LNN_hex_logo.png
+  site-url: https://lucynjoki.github.io
 
   navbar:
+    logo: _resources/LNN_hex_logo.png
+    logo-alt: "Lucy Njoki Njuki logo"
     left:
       - text: Home
         href: index.qmd
@@ -21,6 +23,8 @@ website:
         href: fun-r.qmd
       - text: Stats Comics
         href: comics.qmd
+      - text: TidyTuesday
+        href: tidytuesday.qmd
       - text: Microblogs
         href: microblogs.qmd
 
@@ -35,6 +39,8 @@ website:
         href: "https://www.researchgate.net/profile/Lucy-Njuki"
       - text: "<img src='_resources/Google_Scholar_logo.png' width='18' height='18'>"
         href: "https://scholar.google.com/citations?user=R1SNin0AAAAJ&hl=en"
+
+lang: en-GB
 
 format:
   html:
