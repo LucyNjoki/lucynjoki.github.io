@@ -47,6 +47,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-172ba59bd5e0b52282274ba0c0cc16fc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -168,8 +171,15 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#roasting-my-2020-self" id="toc-roasting-my-2020-self" class="nav-link active" data-scroll-target="#roasting-my-2020-self">Roasting my 2020 self</a></li>
+  <li><a href="#my-charts" id="toc-my-charts" class="nav-link" data-scroll-target="#my-charts">My charts</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
@@ -195,9 +205,20 @@ ul.task-list li input[type="checkbox"] {
 
 <p><a href="https://github.com/rfordatascience/tidytuesday" target="_blank">TidyTuesday</a> is a weekly data project from the R for Data Science community. A new dataset is shared every week, and anyone can make a chart with it and share their code.</p>
 <p>I use it to practise choosing the right chart for a question, sketching ideas by hand before I code them, and working out how much information a chart can hold before it becomes too much. Newest charts come first, so you can see how my plots have changed since my first contributions in 2020. Click a chart to see it full size. All my code is in my <a href="https://github.com/LucyNjoki/Tidy-Tuesday" target="_blank">Tidy-Tuesday repository</a>.</p>
+<section id="roasting-my-2020-self" class="level2">
+<h2 class="anchored" data-anchor-id="roasting-my-2020-self">Roasting my 2020 self</h2>
+<p>My early charts were… a learning experience. So I took my week 8 chart from 2020 and checked it against <a href="https://www.data-to-viz.com/ai-skills/roast-my-chart" target="_blank">Roast my chart</a> by Yan Holtz and Conor Healy. It’s an AI skill from Data to Viz that checks a chart against 61 common data viz mistakes and sorts what it finds into misleading, hard to read and polish. You share a screenshot or your plotting code, and it tells you what to fix.</p>
+<p>My 2020 chart wasn’t misleading (phew), but it was hard to read: a title that didn’t say anything, no units, labels crashing into each other, alphabetical order and a rainbow that meant nothing. Here’s the roast, and the same data redrawn.</p>
+<div class="roast-feature">
+<p><a href="_resources/tidytuesday/roast-2020-wk8-food-co2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="_resources/tidytuesday/roast-2020-wk8-food-co2.png" class="img-fluid" alt="An infographic titled 'I roasted my own 2020 TidyTuesday chart'. At the top, my 2020 bar chart of CO2 emissions by food in Kenya, with six numbered markers. Six cards explain each problem and its fix: the title, a y-axis labelled 'Average' with no units, overlapping labels, rainbow colours, alphabetical order, and two decimal places with no source. 6 flagged: 0 misleading, 4 hard to read, 2 polish. At the bottom, the redrawn chart: sorted horizontal bars in grey with beef highlighted in burgundy, titled 'Beef makes up over half of the CO2 from Kenya's diet'."></a></p>
+</div>
+<p>Now I run every new chart through it before I post. It catches the things I’ve stopped seeing after hours of looking at my own plot.</p>
+</section>
+<section id="my-charts" class="level2">
+<h2 class="anchored" data-anchor-id="my-charts">My charts</h2>
 <div class="cell">
 <div class="cell-output-display">
-<h2 class="tt-year anchored">2026</h2>
+<h3 class="tt-year anchored">2026</h3>
 <div class="card-grid">
 <div class="card tt-card">
 <a href="_resources/tidytuesday/2026-wk50-poty-women.jpg" class="lightbox" data-gallery="tidytuesday" data-description="How often has Time named a woman Person of the Year, and for what? Each square is one year.">
@@ -248,7 +269,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<h2 class="tt-year anchored">2025</h2>
+<h3 class="tt-year anchored">2025</h3>
 <div class="card-grid">
 <div class="card tt-card">
 <a href="_resources/tidytuesday/2025-wk27-xkcd-colours.jpg" class="lightbox" data-gallery="tidytuesday" data-description="The 100 most-named colours from a survey of over 200,000 people, each shown with its hex code.">
@@ -287,7 +308,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<h2 class="tt-year anchored">2024</h2>
+<h3 class="tt-year anchored">2024</h3>
 <div class="card-grid">
 <div class="card tt-card">
 <a href="_resources/tidytuesday/2024-wk47-bobs-burgers.jpg" class="lightbox" data-gallery="tidytuesday" data-description="How dialogue-heavy each episode of Bob's Burgers is, season by season.">
@@ -326,38 +347,44 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 </div>
-<h2 class="tt-year anchored">2021</h2>
+<h3 class="tt-year anchored">2021</h3>
 <div class="card-grid">
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
-<h3 class="anchored">The Olympics</h3>
+<a href="_resources/tidytuesday/2021-wk31-olympics.jpg" class="lightbox" data-gallery="tidytuesday" data-description="Kenya's Olympic entries in the dataset by sex: 613 men and 159 women.">
+<img src="_resources/tidytuesday/2021-wk31-olympics-thumb.jpg" class="tt-thumb" alt="A bar chart titled Gender Distribution in The Olympics (Kenya). A patterned purple bar shows 159 female athletes and a polka-dot yellow bar shows 613 male athletes, with the note 'Clearly male participation dominates!!!'." loading="lazy">
+</a>
+<h3 class="anchored">Kenya's Olympians by sex</h3>
 <div class="meta">Week 31 · Olympics</div>
-<p>Kenya's Olympians by sex.</p>
+<p>Kenya's Olympic entries in the dataset by sex: 613 men and 159 women.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/The%20Olympics/Olympics.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2021_wk31_olympics.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-07-27" target="_blank">Data</a>
 </div>
 </div>
 </div>
-<h2 class="tt-year anchored">2020</h2>
+<h3 class="tt-year anchored">2020</h3>
 <div class="card-grid">
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
+<a href="_resources/tidytuesday/2020-wk32-europe-energy.gif" class="lightbox" data-gallery="tidytuesday" data-description="An animated chart of energy production by type in each European country, year by year.">
+<img src="_resources/tidytuesday/2020-wk32-europe-energy-thumb.jpg" class="tt-thumb" alt="An animated stacked horizontal bar chart of energy production by type for each European country, on a black background. In the 2018 frame, Germany and France produce the most, and conventional thermal and nuclear make up the largest shares." loading="lazy">
+</a>
 <h3 class="anchored">European energy production</h3>
 <div class="meta">Week 32 · European energy</div>
-<p>Energy production by type in each European country.</p>
+<p>An animated chart of energy production by type in each European country, year by year.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/European-Energy/europenergyprod.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk32_europenergyprod.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-04" target="_blank">Data</a>
 </div>
 </div>
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
+<a href="_resources/tidytuesday/2020-wk29-astronauts.jpg" class="lightbox" data-gallery="tidytuesday" data-description="Total mission hours for astronauts, by nationality.">
+<img src="_resources/tidytuesday/2020-wk29-astronauts-thumb.jpg" class="tt-thumb" alt="A dot plot on a black background of total mission hours for each astronaut, grouped by nationality, with a vertical line at the average of 2,968 hours. Most countries sit near zero, while the US and Russia have long tails of astronauts with up to 20,000 hours." loading="lazy">
+</a>
 <h3 class="anchored">Astronauts' time in space</h3>
 <div class="meta">Week 29 · Astronaut database</div>
 <p>Total mission hours for astronauts, by nationality.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Astronauts/Astronauts.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk29_astronauts.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-07-14" target="_blank">Data</a>
 </div>
 </div>
@@ -367,7 +394,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="meta">Week 25 · American slavery and Juneteenth</div>
 <p>Free and enslaved Black people in the US census, 1790 to 1870.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/BlackSlaveryEra-Census%20-16-06-2020/BlackSlavery-Census-16-06-2020.rmd" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk25_census_black_population.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-16" target="_blank">Data</a>
 </div>
 </div>
@@ -377,7 +404,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="meta">Week 24 · African American achievements</div>
 <p>African American firsts by category and over time.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/African-American-Achievement/AfricanAmerican-09-06-2020.rmd" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk24_African-Americans_achiev.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-09" target="_blank">Data</a>
 </div>
 </div>
@@ -387,37 +414,43 @@ ul.task-list li input[type="checkbox"] {
 <div class="meta">Week 19 · Animal Crossing</div>
 <p>Villager personalities by gender, and how players graded the game.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Animals.Rmd" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/Animals.Rmd" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-05-05" target="_blank">Data</a>
 </div>
 </div>
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
+<a href="_resources/tidytuesday/2020-wk15-tour-de-france.jpg" class="lightbox" data-gallery="tidytuesday" data-description="How the winners' average speed has changed over time.">
+<img src="_resources/tidytuesday/2020-wk15-tour-de-france-thumb.jpg" class="tt-thumb" alt="A scatter plot of Tour de France winners' average speed against the edition start date, from 1903 to 2019. Speed rises from about 25 km/h in the early 1900s to about 40 km/h today, with famous winners such as Fausto Coppi, Bernard Hinault and Chris Froome labelled." loading="lazy">
+</a>
 <h3 class="anchored">Tour de France winners</h3>
 <div class="meta">Week 15 · Tour de France</div>
 <p>How the winners' average speed has changed over time.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Tours_de_France.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk15_Tours_de_France.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07" target="_blank">Data</a>
 </div>
 </div>
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
+<a href="_resources/tidytuesday/2020-wk12-office.jpg" class="lightbox" data-gallery="tidytuesday" data-description="Average IMDb rating for each season. Ratings peaked in season 4 and were lowest in season 8.">
+<img src="_resources/tidytuesday/2020-wk12-office-thumb.jpg" class="tt-thumb" alt="A bar chart of The Office's average IMDb rating by season. Ratings range from 7.67 in season 8 to 8.6 in season 4, with each season in a different colour." loading="lazy">
+</a>
 <h3 class="anchored">The Office ratings by season</h3>
 <div class="meta">Week 12 · The Office</div>
-<p>Average IMDb rating for each season of The Office.</p>
+<p>Average IMDb rating for each season. Ratings peaked in season 4 and were lowest in season 8.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/office_ratings_imdb.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk12_office_ratings_imdb.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-03-17" target="_blank">Data</a>
 </div>
 </div>
 <div class="card tt-card">
-<div class="tt-noimg">Code only</div>
+<a href="_resources/tidytuesday/2020-wk8-food-co2.jpg" class="lightbox" data-gallery="tidytuesday" data-description="CO2 emissions from different foods in Kenya. I roasted this one: see the before and after above.">
+<img src="_resources/tidytuesday/2020-wk8-food-co2-thumb.jpg" class="tt-thumb" alt="A bar chart titled Distribution of Carbon(IV)Oxide Emission by Food Category in Kenya, with bars in alphabetical order and a different colour for each food. Beef is highest at 294.38, followed by milk at 135.12 and lamb and goat at 65.14." loading="lazy">
+</a>
 <h3 class="anchored">Food and CO2 emissions</h3>
 <div class="meta">Week 8 · Food consumption and CO2 emissions</div>
-<p>CO2 emissions from different foods in Kenya and Uganda.</p>
+<p>CO2 emissions from different foods in Kenya. I roasted this one: see the before and after above.</p>
 <div class="links">
-<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/food_consumption.R" target="_blank">R code</a>
+<a href="https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk8_food_consumption.R" target="_blank">R code</a>
 <a href="https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-02-18" target="_blank">Data</a>
 </div>
 </div>
@@ -426,6 +459,7 @@ ul.task-list li input[type="checkbox"] {
 </div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -829,6 +863,38 @@ ul.task-list li input[type="checkbox"] {
   });
   </script>
 </div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

@@ -121,15 +121,18 @@
   alt: "Box plots of attendance rates for six university tiers. Ivy Plus universities have the highest and most spread-out rates, while the other tiers sit close to zero."
   script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2024/September/wk37-11_9_2024.qmd
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2024/2024-09-10
-# 2020-2021: my first contributions. The plots were not saved, so these link to the code only.
+# 2020-2021: my first contributions. Entries without an image show a "Code only" label.
 
-- title: "The Olympics"
+- title: "Kenya's Olympians by sex"
   year: 2021
   week: 31
   date: 2021-07-27
   dataset: "Olympics"
-  caption: "Kenya's Olympians by sex."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/The%20Olympics/Olympics.R
+  caption: "Kenya's Olympic entries in the dataset by sex: 613 men and 159 women."
+  image: _resources/tidytuesday/2021-wk31-olympics.jpg
+  thumb: _resources/tidytuesday/2021-wk31-olympics-thumb.jpg
+  alt: "A bar chart titled Gender Distribution in The Olympics (Kenya). A patterned purple bar shows 159 female athletes and a polka-dot yellow bar shows 613 male athletes, with the note 'Clearly male participation dominates!!!'."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2021_wk31_olympics.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2021/2021-07-27
 
 - title: "European energy production"
@@ -137,8 +140,11 @@
   week: 32
   date: 2020-08-04
   dataset: "European energy"
-  caption: "Energy production by type in each European country."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/European-Energy/europenergyprod.R
+  caption: "An animated chart of energy production by type in each European country, year by year."
+  image: _resources/tidytuesday/2020-wk32-europe-energy.gif
+  thumb: _resources/tidytuesday/2020-wk32-europe-energy-thumb.jpg
+  alt: "An animated stacked horizontal bar chart of energy production by type for each European country, on a black background. In the 2018 frame, Germany and France produce the most, and conventional thermal and nuclear make up the largest shares."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk32_europenergyprod.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-08-04
 
 - title: "Astronauts' time in space"
@@ -147,7 +153,10 @@
   date: 2020-07-14
   dataset: "Astronaut database"
   caption: "Total mission hours for astronauts, by nationality."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Astronauts/Astronauts.R
+  image: _resources/tidytuesday/2020-wk29-astronauts.jpg
+  thumb: _resources/tidytuesday/2020-wk29-astronauts-thumb.jpg
+  alt: "A dot plot on a black background of total mission hours for each astronaut, grouped by nationality, with a vertical line at the average of 2,968 hours. Most countries sit near zero, while the US and Russia have long tails of astronauts with up to 20,000 hours."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk29_astronauts.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-07-14
 
 - title: "Black population in the US census"
@@ -155,8 +164,11 @@
   week: 25
   date: 2020-06-16
   dataset: "American slavery and Juneteenth"
-  caption: "Free and enslaved Black people in the US census, 1790 to 1870."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/BlackSlaveryEra-Census%20-16-06-2020/BlackSlavery-Census-16-06-2020.rmd
+  caption: "The average free and enslaved Black population in each US census, 1790 to 1870."
+  image: _resources/tidytuesday/2020-wk25-census.jpg
+  thumb: _resources/tidytuesday/2020-wk25-census-thumb.jpg
+  alt: "Two bar charts side by side. The left, in navy, shows the average free Black population per census, rising slowly from 25,512 in 1790 to about 105,000 by 1860, then jumping to 1,045,716 in 1870. The right, in dark red, shows the average enslaved Black population rising from 299,006 in 1790 to 847,234 in 1860, and 0 in 1870."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk25_census_black_population.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-16
 
 - title: "African American firsts"
@@ -164,17 +176,23 @@
   week: 24
   date: 2020-06-09
   dataset: "African American achievements"
-  caption: "African American firsts by category and over time."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/African-American-Achievement/AfricanAmerican-09-06-2020.rmd
+  caption: "African American firsts over time, with one histogram for each of eight categories."
+  image: _resources/tidytuesday/2020-wk24-african-american-firsts.jpg
+  thumb: _resources/tidytuesday/2020-wk24-african-american-firsts-thumb.jpg
+  alt: "Eight small histograms of African American firsts by year, from about 1730 to 2020, one per category: Arts & Entertainment, Education & Science, Law, Military, Politics, Religion, Social & Jobs, and Sports. Most categories have few firsts before 1900 and many more in the 20th century. Arts & Entertainment peaks around the 1960s and Politics in the 2000s."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk24_African-Americans_achiev.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-06-09
 
-- title: "Animal Crossing villagers and reviews"
+- title: "Animal Crossing villager personalities by gender"
   year: 2020
   week: 19
   date: 2020-05-05
   dataset: "Animal Crossing"
-  caption: "Villager personalities by gender, and how players graded the game."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Animals.Rmd
+  caption: "Each villager personality appears for only one gender: four for male villagers and four for female."
+  image: _resources/tidytuesday/2020-wk19-animal-crossing.jpg
+  thumb: _resources/tidytuesday/2020-wk19-animal-crossing-thumb.jpg
+  alt: "A horizontal bar chart of Animal Crossing villager personalities by gender, as a percentage of each gender. Male villagers are lazy (29.41%), jock (26.96%), cranky (26.96%) or smug (16.67%). Female villagers are normal (31.55%), snooty (29.41%), peppy (26.2%) or uchi (12.83%)."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/Animals.Rmd
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-05-05
 
 - title: "Tour de France winners"
@@ -183,7 +201,10 @@
   date: 2020-04-07
   dataset: "Tour de France"
   caption: "How the winners' average speed has changed over time."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/Tours_de_France.R
+  image: _resources/tidytuesday/2020-wk15-tour-de-france.jpg
+  thumb: _resources/tidytuesday/2020-wk15-tour-de-france-thumb.jpg
+  alt: "A scatter plot of Tour de France winners' average speed against the edition start date, from 1903 to 2019. Speed rises from about 25 km/h in the early 1900s to about 40 km/h today, with famous winners such as Fausto Coppi, Bernard Hinault and Chris Froome labelled."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk15_Tours_de_France.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-04-07
 
 - title: "The Office ratings by season"
@@ -191,8 +212,11 @@
   week: 12
   date: 2020-03-17
   dataset: "The Office"
-  caption: "Average IMDb rating for each season of The Office."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/office_ratings_imdb.R
+  caption: "Average IMDb rating for each season. Ratings peaked in season 4 and were lowest in season 8."
+  image: _resources/tidytuesday/2020-wk12-office.jpg
+  thumb: _resources/tidytuesday/2020-wk12-office-thumb.jpg
+  alt: "A bar chart of The Office's average IMDb rating by season. Ratings range from 7.67 in season 8 to 8.6 in season 4, with each season in a different colour."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk12_office_ratings_imdb.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-03-17
 
 - title: "Food and CO2 emissions"
@@ -200,6 +224,9 @@
   week: 8
   date: 2020-02-18
   dataset: "Food consumption and CO2 emissions"
-  caption: "CO2 emissions from different foods in Kenya and Uganda."
-  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/food_consumption.R
+  caption: "CO2 emissions from different foods in Kenya. I roasted this one: see the before and after above."
+  image: _resources/tidytuesday/2020-wk8-food-co2.jpg
+  thumb: _resources/tidytuesday/2020-wk8-food-co2-thumb.jpg
+  alt: "A bar chart titled Distribution of Carbon(IV)Oxide Emission by Food Category in Kenya, with bars in alphabetical order and a different colour for each food. Beef is highest at 294.38, followed by milk at 135.12 and lamb and goat at 65.14."
+  script: https://github.com/LucyNjoki/Tidy-Tuesday/blob/master/2020_2021/src/2020_wk8_food_consumption.R
   data: https://github.com/rfordatascience/tidytuesday/tree/main/data/2020/2020-02-18

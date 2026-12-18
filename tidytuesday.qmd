@@ -7,6 +7,20 @@ lightbox: true
 
 I use it to practise choosing the right chart for a question, sketching ideas by hand before I code them, and working out how much information a chart can hold before it becomes too much. Newest charts come first, so you can see how my plots have changed since my first contributions in 2020. Click a chart to see it full size. All my code is in my [Tidy-Tuesday repository](https://github.com/LucyNjoki/Tidy-Tuesday){target="_blank"}.
 
+## Roasting my 2020 self
+
+My early charts were... a learning experience. So I took my week 8 chart from 2020 and checked it against [Roast my chart](https://www.data-to-viz.com/ai-skills/roast-my-chart){target="_blank"} by Yan Holtz and Conor Healy. It's an AI skill from Data to Viz that checks a chart against 61 common data viz mistakes and sorts what it finds into misleading, hard to read and polish. You share a screenshot or your plotting code, and it tells you what to fix.
+
+My 2020 chart wasn't misleading (phew), but it was hard to read: a title that didn't say anything, no units, labels crashing into each other, alphabetical order and a rainbow that meant nothing. Here's the roast, and the same data redrawn.
+
+::: {.roast-feature}
+![](_resources/tidytuesday/roast-2020-wk8-food-co2.png){.lightbox fig-alt="An infographic titled 'I roasted my own 2020 TidyTuesday chart'. At the top, my 2020 bar chart of CO2 emissions by food in Kenya, with six numbered markers. Six cards explain each problem and its fix: the title, a y-axis labelled 'Average' with no units, overlapping labels, rainbow colours, alphabetical order, and two decimal places with no source. 6 flagged: 0 misleading, 4 hard to read, 2 polish. At the bottom, the redrawn chart: sorted horizontal bars in grey with beef highlighted in burgundy, titled 'Beef makes up over half of the CO2 from Kenya's diet'."}
+:::
+
+Now I run every new chart through it before I post. It catches the things I've stopped seeing after hours of looking at my own plot.
+
+## My charts
+
 ```{r}
 #| label: render-tidytuesday
 #| echo: false
@@ -46,7 +60,7 @@ years <- sort(unique(vapply(tt, function(p) as.integer(p$year), 1L)), decreasing
 tagList(lapply(years, function(y) {
   these <- Filter(function(p) as.integer(p$year) == y, tt)
   tagList(
-    tags$h2(class = "tt-year", y),
+    tags$h3(class = "tt-year", y),
     tags$div(class = "card-grid", lapply(these, card))
   )
 }))

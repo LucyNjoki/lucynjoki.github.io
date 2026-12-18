@@ -279,7 +279,8 @@ code:not(pre code) {
 
 /* ---------- TidyTuesday ---------- */
 .tt-year {
-  margin-top: 2.2rem;
+  margin-top: 2rem;
+  font-size: 1.5rem;
 }
 .tt-card .tt-thumb {
   display: block;
@@ -294,6 +295,8 @@ code:not(pre code) {
 }
 .tt-card a.lightbox:hover .tt-thumb { transform: scale(1.02); }
 .tt-card h3 { font-size: 1.1rem; }
+.tt-card { justify-content: flex-start; }
+.tt-card .links { margin-top: auto; padding-top: 4px; }
 .tt-noimg {
   display: inline-block;
   align-self: flex-start;
@@ -305,4 +308,16 @@ code:not(pre code) {
   color: var(--muted);
   font-size: 0.8rem;
   font-style: italic;
+}
+
+/* Roast feature on the TidyTuesday page */
+.roast-feature {
+  max-width: 760px;
+  margin: 1.2rem auto 1.4rem;
+}
+.roast-feature img {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #EFE3E7;
+  box-shadow: 0 6px 20px rgba(122, 18, 51, 0.12);
 }
